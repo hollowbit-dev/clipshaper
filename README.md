@@ -50,6 +50,10 @@ npm run site       # builds the website into docs/
 node test/e2e.mjs  # app end to end
 ```
 
+## Support Hollowbit
+
+Clipshaper is free and always will be. If it saved you some time, you can leave a tip on [Ko-fi](https://ko-fi.com/hollowbit). It helps me keep making free apps.
+
 ## More free apps from Hollowbit
 
 - **[Melodyshaper](https://hollowbit.dev/melodyshaper/)**: hum a tune, make a song
